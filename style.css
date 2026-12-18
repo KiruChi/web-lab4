@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    padding: 20px;
+}
+
+.box {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: 1px solid #999999;
+    padding: 20px;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+p {
+    font-size: 16px;
+}
